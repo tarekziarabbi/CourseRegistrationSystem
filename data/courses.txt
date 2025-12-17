@@ -1,0 +1,6 @@
+CSE110|OOP|4|25|3
+CSE207|Data Structures|4|25|2
+CSE209|Electrical circuits|4|25|3
+CSE106|Discreate Mathematics|4|25|1
+ENG101|Basic English|3|30|2
+MAT104|Co-ordinate Geometry|3|30|0

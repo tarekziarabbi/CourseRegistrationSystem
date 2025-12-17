@@ -1,0 +1,3 @@
+2025362|Rabby|rabby@std.ewubd.edu|rabby|CSE|15|3
+2025090|Tanjir|tanjir@std.ewubd.edu|tanjir|CSE|13|0
+2024402|Sowrov|sowrov@std.ewubd.edu|sowrov|BBA|10|0
